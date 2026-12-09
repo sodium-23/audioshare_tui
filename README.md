@@ -68,7 +68,3 @@ Because `audio-share` streams audio over UDP (which `adb reverse` does not tunne
 * **Channels:** `2` (Stereo), `1` (Mono)
 * **Sample Rate:** `48000`, `44100`, `96000` Hz
 * **Buffer (`-b`):** `1024`, `2048`, `4096`, `8192`
-
-```
-
-```
